@@ -19,7 +19,7 @@
 
 Cara Install Project
 1. Clone repository
-git clone https://github.com//manajemen-karyawan.git
+https://github.com/MuhDhiyaulLami/manajemen-karyawan.git
 cd manajemen-karyawan
 
 2.Install dependencies
